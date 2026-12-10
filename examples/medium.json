@@ -1,0 +1,688 @@
+{
+  "horizon": 42,
+  "patients": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10",
+    "P11",
+    "P12",
+    "P13",
+    "P14",
+    "P15",
+    "P16",
+    "P17",
+    "P18",
+    "P19",
+    "P20"
+  ],
+  "stations": [
+    {
+      "id": "S01",
+      "availability": [
+        [
+          0,
+          20
+        ],
+        [
+          22,
+          42
+        ]
+      ]
+    },
+    {
+      "id": "S02",
+      "availability": [
+        [
+          0,
+          42
+        ]
+      ]
+    },
+    {
+      "id": "S03",
+      "availability": [
+        [
+          0,
+          20
+        ],
+        [
+          22,
+          42
+        ]
+      ]
+    },
+    {
+      "id": "S04",
+      "availability": [
+        [
+          0,
+          42
+        ]
+      ]
+    },
+    {
+      "id": "S05",
+      "availability": [
+        [
+          0,
+          20
+        ],
+        [
+          22,
+          42
+        ]
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "P01-T1",
+      "patient_id": "P01",
+      "duration": 2,
+      "eligible_station_ids": [
+        "S01",
+        "S02"
+      ],
+      "release": 0,
+      "latest_finish": 4,
+      "soft_due": 3,
+      "weight": 4
+    },
+    {
+      "id": "P02-T1",
+      "patient_id": "P02",
+      "duration": 2,
+      "eligible_station_ids": [
+        "S01",
+        "S05"
+      ],
+      "release": 0,
+      "latest_finish": 5,
+      "soft_due": 3,
+      "weight": 5
+    },
+    {
+      "id": "P03-T1",
+      "patient_id": "P03",
+      "duration": 4,
+      "eligible_station_ids": [
+        "S02",
+        "S03"
+      ],
+      "release": 0,
+      "latest_finish": 9,
+      "soft_due": 2,
+      "weight": 4
+    },
+    {
+      "id": "P04-T1",
+      "patient_id": "P04",
+      "duration": 2,
+      "eligible_station_ids": [
+        "S02",
+        "S03"
+      ],
+      "release": 0,
+      "latest_finish": 8,
+      "soft_due": 2,
+      "weight": 3
+    },
+    {
+      "id": "P05-T1",
+      "patient_id": "P05",
+      "duration": 2,
+      "eligible_station_ids": [
+        "S03",
+        "S04"
+      ],
+      "release": 0,
+      "latest_finish": 4,
+      "soft_due": 2,
+      "weight": 1
+    },
+    {
+      "id": "P01-T2",
+      "patient_id": "P01",
+      "duration": 4,
+      "eligible_station_ids": [
+        "S01",
+        "S03"
+      ],
+      "release": 4,
+      "latest_finish": 12,
+      "soft_due": 11,
+      "weight": 3
+    },
+    {
+      "id": "P02-T2",
+      "patient_id": "P02",
+      "duration": 4,
+      "eligible_station_ids": [
+        "S02",
+        "S05"
+      ],
+      "release": 3,
+      "latest_finish": 12,
+      "soft_due": 7,
+      "weight": 2
+    },
+    {
+      "id": "P03-T2",
+      "patient_id": "P03",
+      "duration": 2,
+      "eligible_station_ids": [
+        "S02",
+        "S04"
+      ],
+      "release": 5,
+      "latest_finish": 13,
+      "soft_due": 7,
+      "weight": 4
+    },
+    {
+      "id": "P04-T2",
+      "patient_id": "P04",
+      "duration": 2,
+      "eligible_station_ids": [
+        "S02",
+        "S04"
+      ],
+      "release": 4,
+      "latest_finish": 11,
+      "soft_due": 7,
+      "weight": 1
+    },
+    {
+      "id": "P05-T2",
+      "patient_id": "P05",
+      "duration": 4,
+      "eligible_station_ids": [
+        "S01",
+        "S03"
+      ],
+      "release": 4,
+      "latest_finish": 14,
+      "soft_due": 9,
+      "weight": 3
+    },
+    {
+      "id": "P06-T1",
+      "patient_id": "P06",
+      "duration": 2,
+      "eligible_station_ids": [
+        "S03",
+        "S05"
+      ],
+      "release": 8,
+      "latest_finish": 16,
+      "soft_due": 9,
+      "weight": 2
+    },
+    {
+      "id": "P07-T1",
+      "patient_id": "P07",
+      "duration": 2,
+      "eligible_station_ids": [
+        "S02",
+        "S05"
+      ],
+      "release": 9,
+      "latest_finish": 18,
+      "soft_due": 11,
+      "weight": 3
+    },
+    {
+      "id": "P08-T1",
+      "patient_id": "P08",
+      "duration": 2,
+      "eligible_station_ids": [
+        "S03",
+        "S04"
+      ],
+      "release": 7,
+      "latest_finish": 17,
+      "soft_due": 13,
+      "weight": 4
+    },
+    {
+      "id": "P09-T1",
+      "patient_id": "P09",
+      "duration": 2,
+      "eligible_station_ids": [
+        "S02",
+        "S04"
+      ],
+      "release": 8,
+      "latest_finish": 18,
+      "soft_due": 10,
+      "weight": 1
+    },
+    {
+      "id": "P10-T1",
+      "patient_id": "P10",
+      "duration": 2,
+      "eligible_station_ids": [
+        "S01",
+        "S03"
+      ],
+      "release": 7,
+      "latest_finish": 17,
+      "soft_due": 13,
+      "weight": 1
+    },
+    {
+      "id": "P06-T2",
+      "patient_id": "P06",
+      "duration": 4,
+      "eligible_station_ids": [
+        "S01",
+        "S04"
+      ],
+      "release": 12,
+      "latest_finish": 23,
+      "soft_due": 18,
+      "weight": 1
+    },
+    {
+      "id": "P07-T2",
+      "patient_id": "P07",
+      "duration": 3,
+      "eligible_station_ids": [
+        "S02",
+        "S05"
+      ],
+      "release": 14,
+      "latest_finish": 21,
+      "soft_due": 18,
+      "weight": 5
+    },
+    {
+      "id": "P08-T2",
+      "patient_id": "P08",
+      "duration": 4,
+      "eligible_station_ids": [
+        "S01",
+        "S03"
+      ],
+      "release": 12,
+      "latest_finish": 23,
+      "soft_due": 20,
+      "weight": 5
+    },
+    {
+      "id": "P09-T2",
+      "patient_id": "P09",
+      "duration": 2,
+      "eligible_station_ids": [
+        "S02",
+        "S04"
+      ],
+      "release": 14,
+      "latest_finish": 19,
+      "soft_due": 18,
+      "weight": 3
+    },
+    {
+      "id": "P10-T2",
+      "patient_id": "P10",
+      "duration": 2,
+      "eligible_station_ids": [
+        "S01",
+        "S02"
+      ],
+      "release": 14,
+      "latest_finish": 22,
+      "soft_due": 16,
+      "weight": 1
+    },
+    {
+      "id": "P11-T1",
+      "patient_id": "P11",
+      "duration": 2,
+      "eligible_station_ids": [
+        "S02",
+        "S05"
+      ],
+      "release": 19,
+      "latest_finish": 27,
+      "soft_due": 23,
+      "weight": 5
+    },
+    {
+      "id": "P12-T1",
+      "patient_id": "P12",
+      "duration": 2,
+      "eligible_station_ids": [
+        "S01",
+        "S03"
+      ],
+      "release": 20,
+      "latest_finish": 29,
+      "soft_due": 25,
+      "weight": 3
+    },
+    {
+      "id": "P13-T1",
+      "patient_id": "P13",
+      "duration": 4,
+      "eligible_station_ids": [
+        "S04",
+        "S05"
+      ],
+      "release": 22,
+      "latest_finish": 30,
+      "soft_due": 25,
+      "weight": 1
+    },
+    {
+      "id": "P14-T1",
+      "patient_id": "P14",
+      "duration": 2,
+      "eligible_station_ids": [
+        "S02",
+        "S05"
+      ],
+      "release": 20,
+      "latest_finish": 28,
+      "soft_due": 22,
+      "weight": 1
+    },
+    {
+      "id": "P15-T1",
+      "patient_id": "P15",
+      "duration": 2,
+      "eligible_station_ids": [
+        "S01",
+        "S03"
+      ],
+      "release": 21,
+      "latest_finish": 28,
+      "soft_due": 21,
+      "weight": 5
+    },
+    {
+      "id": "P11-T2",
+      "patient_id": "P11",
+      "duration": 4,
+      "eligible_station_ids": [
+        "S02",
+        "S05"
+      ],
+      "release": 26,
+      "latest_finish": 36,
+      "soft_due": 31,
+      "weight": 2
+    },
+    {
+      "id": "P12-T2",
+      "patient_id": "P12",
+      "duration": 2,
+      "eligible_station_ids": [
+        "S03",
+        "S05"
+      ],
+      "release": 25,
+      "latest_finish": 34,
+      "soft_due": 29,
+      "weight": 4
+    },
+    {
+      "id": "P13-T2",
+      "patient_id": "P13",
+      "duration": 4,
+      "eligible_station_ids": [
+        "S01",
+        "S04"
+      ],
+      "release": 26,
+      "latest_finish": 36,
+      "soft_due": 30,
+      "weight": 1
+    },
+    {
+      "id": "P14-T2",
+      "patient_id": "P14",
+      "duration": 2,
+      "eligible_station_ids": [
+        "S02",
+        "S05"
+      ],
+      "release": 24,
+      "latest_finish": 34,
+      "soft_due": 27,
+      "weight": 4
+    },
+    {
+      "id": "P15-T2",
+      "patient_id": "P15",
+      "duration": 3,
+      "eligible_station_ids": [
+        "S01",
+        "S05"
+      ],
+      "release": 26,
+      "latest_finish": 32,
+      "soft_due": 30,
+      "weight": 5
+    },
+    {
+      "id": "P16-T1",
+      "patient_id": "P16",
+      "duration": 2,
+      "eligible_station_ids": [
+        "S01",
+        "S05"
+      ],
+      "release": 30,
+      "latest_finish": 39,
+      "soft_due": 32,
+      "weight": 4
+    },
+    {
+      "id": "P17-T1",
+      "patient_id": "P17",
+      "duration": 2,
+      "eligible_station_ids": [
+        "S04",
+        "S05"
+      ],
+      "release": 31,
+      "latest_finish": 39,
+      "soft_due": 33,
+      "weight": 4
+    },
+    {
+      "id": "P18-T1",
+      "patient_id": "P18",
+      "duration": 3,
+      "eligible_station_ids": [
+        "S03",
+        "S05"
+      ],
+      "release": 32,
+      "latest_finish": 39,
+      "soft_due": 35,
+      "weight": 2
+    },
+    {
+      "id": "P19-T1",
+      "patient_id": "P19",
+      "duration": 4,
+      "eligible_station_ids": [
+        "S01",
+        "S04"
+      ],
+      "release": 29,
+      "latest_finish": 40,
+      "soft_due": 33,
+      "weight": 1
+    },
+    {
+      "id": "P20-T1",
+      "patient_id": "P20",
+      "duration": 4,
+      "eligible_station_ids": [
+        "S02",
+        "S03"
+      ],
+      "release": 32,
+      "latest_finish": 39,
+      "soft_due": 35,
+      "weight": 1
+    },
+    {
+      "id": "P16-T2",
+      "patient_id": "P16",
+      "duration": 4,
+      "eligible_station_ids": [
+        "S02",
+        "S05"
+      ],
+      "release": 34,
+      "latest_finish": 42,
+      "soft_due": 42,
+      "weight": 1
+    },
+    {
+      "id": "P17-T2",
+      "patient_id": "P17",
+      "duration": 4,
+      "eligible_station_ids": [
+        "S01",
+        "S04"
+      ],
+      "release": 36,
+      "latest_finish": 42,
+      "soft_due": 41,
+      "weight": 2
+    },
+    {
+      "id": "P18-T2",
+      "patient_id": "P18",
+      "duration": 3,
+      "eligible_station_ids": [
+        "S02",
+        "S03"
+      ],
+      "release": 35,
+      "latest_finish": 42,
+      "soft_due": 41,
+      "weight": 3
+    },
+    {
+      "id": "P19-T2",
+      "patient_id": "P19",
+      "duration": 2,
+      "eligible_station_ids": [
+        "S04",
+        "S05"
+      ],
+      "release": 34,
+      "latest_finish": 41,
+      "soft_due": 36,
+      "weight": 5
+    },
+    {
+      "id": "P20-T2",
+      "patient_id": "P20",
+      "duration": 4,
+      "eligible_station_ids": [
+        "S02",
+        "S04"
+      ],
+      "release": 36,
+      "latest_finish": 42,
+      "soft_due": 38,
+      "weight": 2
+    }
+  ],
+  "precedences": [
+    {
+      "before": "P01-T1",
+      "after": "P01-T2"
+    },
+    {
+      "before": "P02-T1",
+      "after": "P02-T2"
+    },
+    {
+      "before": "P03-T1",
+      "after": "P03-T2"
+    },
+    {
+      "before": "P04-T1",
+      "after": "P04-T2"
+    },
+    {
+      "before": "P05-T1",
+      "after": "P05-T2"
+    },
+    {
+      "before": "P06-T1",
+      "after": "P06-T2"
+    },
+    {
+      "before": "P07-T1",
+      "after": "P07-T2"
+    },
+    {
+      "before": "P08-T1",
+      "after": "P08-T2"
+    },
+    {
+      "before": "P09-T1",
+      "after": "P09-T2"
+    },
+    {
+      "before": "P10-T1",
+      "after": "P10-T2"
+    },
+    {
+      "before": "P11-T1",
+      "after": "P11-T2"
+    },
+    {
+      "before": "P12-T1",
+      "after": "P12-T2"
+    },
+    {
+      "before": "P13-T1",
+      "after": "P13-T2"
+    },
+    {
+      "before": "P14-T1",
+      "after": "P14-T2"
+    },
+    {
+      "before": "P15-T1",
+      "after": "P15-T2"
+    },
+    {
+      "before": "P16-T1",
+      "after": "P16-T2"
+    },
+    {
+      "before": "P17-T1",
+      "after": "P17-T2"
+    },
+    {
+      "before": "P18-T1",
+      "after": "P18-T2"
+    },
+    {
+      "before": "P19-T1",
+      "after": "P19-T2"
+    },
+    {
+      "before": "P20-T1",
+      "after": "P20-T2"
+    }
+  ]
+}
